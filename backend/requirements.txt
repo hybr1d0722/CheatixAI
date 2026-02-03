@@ -1,0 +1,9 @@
+# Web framework + server
+fastapi
+uvicorn[standard]
+
+# Chess PGN parsing
+python-chess
+
+# Data models / validation
+pydantic
