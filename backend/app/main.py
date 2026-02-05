@@ -1,13 +1,13 @@
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
-from schemas import (
+from .schemas import (
     AnalyzeGameRequest,
     AnalyzeGameResponse,
     OpponentProfileRequest,
     OpponentProfileResponse,
 )
-from services import analyze_single_game, build_opponent_profile
+from .services import analyze_single_game, build_opponent_profile
 
 app = FastAPI(title="Cheatix.ai backend", version="0.1.0")
 
@@ -38,13 +38,13 @@ def api_analyze_game(req: AnalyzeGameRequest):
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
-from schemas import (
+from .schemas import (
     AnalyzeGameRequest,
     AnalyzeGameResponse,
     OpponentProfileRequest,
     OpponentProfileResponse,
 )
-from services import analyze_single_game, build_opponent_profile
+from .services import analyze_single_game, build_opponent_profile
 
 # ... остальной код выше без изменений ...
 

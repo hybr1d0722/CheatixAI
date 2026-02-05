@@ -2,7 +2,7 @@ import math
 import re
 from typing import Dict, List, Tuple
 
-from schemas import (
+from .schemas import (
     AnalyzeGameResponse,
     FirstMoveStats,
     GameSummary,
